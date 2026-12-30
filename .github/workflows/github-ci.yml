@@ -14,4 +14,4 @@ jobs:
     permissions:
       contents: read
       security-events: write  # CodeQL publishes results evaluated by the reusable gate.
-    uses: gomaja/github-ci/.github/workflows/go.yml@2f47a5277c69487940cf47ae94586f98153a8542
+    uses: gomaja/github-ci/.github/workflows/go.yml@957295e1e2c9a41b32092946c376dd8696a064fb
